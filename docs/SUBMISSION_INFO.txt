@@ -1,0 +1,11 @@
+GitHub Repository: https://github.com/zehrakirim/smartbrew-ai
+Course: DVA332 - Software Engineering 1 (Lab Assignment 3)
+Model Used: Google Gemini (via Antigravity AI Assistant)
+
+Included in this Canvas Submission ZIP:
+1. docs/TaskA_Requirements_Elicitation.md   (FR1-FR15, NFR1-NFR5, US1-US15, Product Backlog matching G21Lab2 format)
+2. docs/TaskA_Prompting_Transcript.md       (Prompting strategy, main prompts, key responses)
+3. docs/TaskA_Comparison_With_Assignment2.md (Side-by-side & Git-diff comparison vs G21Lab2 + rejected suggestions)
+4. docs/TaskB_Code_Generation_Notes.md      (10 selected functionalities, Task B conversation log & verification notes)
+5. src/                                     (Full Java 21 source code with Purpose/Input/Output Javadocs & 35-test suite)
+6. README.md, pom.xml, Dockerfile, run.sh   (Setup and execution instructions)
